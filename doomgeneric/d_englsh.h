@@ -74,7 +74,7 @@
 //
 //	P_inter.C
 //
-#define GOTARMOR	"Picked up the armor."
+#define GOTARMOR	"Podobral bronyu (19*28)."
 #define GOTMEGA	"Picked up the MegaArmor!"
 #define GOTHTHBONUS	"Picked up a health bonus."
 #define GOTARMBONUS	"Picked up an armor bonus."
